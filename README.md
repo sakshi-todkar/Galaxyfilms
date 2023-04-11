@@ -55,5 +55,8 @@ $ kubectl apply -f frontend.yaml
 ![image](https://user-images.githubusercontent.com/36677428/188502955-9d4193e8-ed9f-435b-acb1-5820004f1eb6.png)
 
 
+#----------------------------------------------------------------
+## For Kubernetes Deployment create one secret in kubernetes cluster
 
+kubectl -n default create secret docker-registry myghsecret --docker-server=ghcr.io --docker-username=xxxxxxx --docker-password=xxxxxxx  --docker-email=xxxxxxx
   
